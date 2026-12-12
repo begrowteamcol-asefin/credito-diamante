@@ -1,6 +1,6 @@
 {
-  "name": "BE Wallet · Préstamos",
-  "short_name": "BE Wallet",
+  "name": "BE Wallet · Créditos Diamante",
+  "short_name": "Créditos Diamante",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
